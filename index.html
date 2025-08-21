@@ -1,0 +1,67 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Login Form – Username & Password</title>
+<link rel="stylesheet" href="index.css" />
+</head>
+<body>
+<main class="card" role="main">
+<h1>Login</h1>
+<p class="sub">Enter your username and password to continue.</p>
+
+
+<form id="loginForm" novalidate>
+<!-- Username -->
+<div class="field">
+<label class="label" for="username">
+<span>Username</span>
+<small id="userMeta" aria-live="polite"></small>
+</label>
+<div class="input">
+<input id="username" name="username" type="text" placeholder="e.g. admin" autocomplete="username" required minlength="3" />
+</div>
+</div>
+
+
+<!-- Password -->
+<div class="field">
+<label class="label" for="password">
+<span>Password</span>
+<small id="passMeta" aria-live="polite"></small>
+</label>
+<div class="input">
+<input id="password" name="password" type="password" placeholder="Your password" autocomplete="current-password" required minlength="6" />
+<button type="button" class="toggle" id="togglePassword" aria-label="Show password">Show</button>
+</div>
+<div class="help">Minimum 6 characters. Avoid common words.</div>
+</div>
+
+
+<div class="row">
+<label class="checkbox">
+<input type="checkbox" id="remember" name="remember" />
+<span>Remember me</span>
+</label>
+<a href="#" style="color:#93c5fd; text-decoration:none">Forgot password?</a>
+</div>
+
+
+<button id="loginBtn" class="btn" type="submit" disabled>Log in</button>
+
+
+<div id="message" class="help" aria-live="polite"></div>
+</form>
+
+
+<div class="hint">
+Demo credentials (client-side only):
+<div><code>admin / secret123</code></div>
+<div><code>user / pass1234</code></div>
+</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
